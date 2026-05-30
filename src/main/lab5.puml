@@ -1,0 +1,515 @@
+@startuml
+skinparam packageStyle rectangle
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+skinparam linetype ortho
+left to right direction
+
+package "root" {
+  class Main {
+    - Main()
+    + {static} main(args : String[]) : void
+  }
+
+  class Console {
+    - dataFileName : String
+    - in : InputManager
+    - out : OutputManager
+    + Console(dataFileName : String, in : InputManager, out : OutputManager)
+    + run() : void
+    - {static} registerCommands(cm : CommandManager, collectionManager : CollectionManager) : void
+  }
+}
+
+package "commands" {
+  interface Command {
+    + name() : String
+    + description() : String
+    + execute(args : String[], ctx : ExecutionContext) : boolean
+  }
+
+  class AddCommand {
+    - collectionManager : CollectionManager
+    + AddCommand(collectionManager : CollectionManager)
+    + name() : String
+    + description() : String
+    + execute(args : String[], ctx : ExecutionContext) : boolean
+  }
+
+  class AddIfMinCommand {
+    - collectionManager : CollectionManager
+    + AddIfMinCommand(collectionManager : CollectionManager)
+    + name() : String
+    + description() : String
+    + execute(args : String[], ctx : ExecutionContext) : boolean
+  }
+
+  class ClearCommand {
+    - collectionManager : CollectionManager
+    + ClearCommand(collectionManager : CollectionManager)
+    + name() : String
+    + description() : String
+    + execute(args : String[], ctx : ExecutionContext) : boolean
+  }
+
+  class CountLessThanWeaponTypeCommand {
+    - collectionManager : CollectionManager
+    + CountLessThanWeaponTypeCommand(collectionManager : CollectionManager)
+    + name() : String
+    + description() : String
+    + execute(args : String[], ctx : ExecutionContext) : boolean
+  }
+
+  class ExecuteScriptCommand {
+    - commandManager : CommandManager
+    + ExecuteScriptCommand(commandManager : CommandManager)
+    + name() : String
+    + description() : String
+    + execute(args : String[], ctx : ExecutionContext) : boolean
+  }
+
+  class ExitCommand {
+    + name() : String
+    + description() : String
+    + execute(args : String[], ctx : ExecutionContext) : boolean
+  }
+
+  class HelpCommand {
+    - commandManager : CommandManager
+    + HelpCommand(commandManager : CommandManager)
+    + name() : String
+    + description() : String
+    + execute(args : String[], ctx : ExecutionContext) : boolean
+  }
+
+  class HistoryCommand {
+    - historyManager : HistoryManager
+    + HistoryCommand(historyManager : HistoryManager)
+    + name() : String
+    + description() : String
+    + execute(args : String[], ctx : ExecutionContext) : boolean
+  }
+
+  class InfoCommand {
+    - collectionManager : CollectionManager
+    + InfoCommand(collectionManager : CollectionManager)
+    + name() : String
+    + description() : String
+    + execute(args : String[], ctx : ExecutionContext) : boolean
+  }
+
+  class PrintAscendingCommand {
+    - collectionManager : CollectionManager
+    + PrintAscendingCommand(collectionManager : CollectionManager)
+    + name() : String
+    + description() : String
+    + execute(args : String[], ctx : ExecutionContext) : boolean
+  }
+
+  class PrintFieldDescendingCarCommand {
+    - collectionManager : CollectionManager
+    + PrintFieldDescendingCarCommand(collectionManager : CollectionManager)
+    + name() : String
+    + description() : String
+    + execute(args : String[], ctx : ExecutionContext) : boolean
+  }
+
+  class RemoveByIdCommand {
+    - collectionManager : CollectionManager
+    + RemoveByIdCommand(collectionManager : CollectionManager)
+    + name() : String
+    + description() : String
+    + execute(args : String[], ctx : ExecutionContext) : boolean
+  }
+
+  class RemoveLowerCommand {
+    - collectionManager : CollectionManager
+    + RemoveLowerCommand(collectionManager : CollectionManager)
+    + name() : String
+    + description() : String
+    + execute(args : String[], ctx : ExecutionContext) : boolean
+  }
+
+  class SaveCommand {
+    - collectionManager : CollectionManager
+    + SaveCommand(collectionManager : CollectionManager)
+    + name() : String
+    + description() : String
+    + execute(args : String[], ctx : ExecutionContext) : boolean
+  }
+
+  class ShowCommand {
+    - collectionManager : CollectionManager
+    + ShowCommand(collectionManager : CollectionManager)
+    + name() : String
+    + description() : String
+    + execute(args : String[], ctx : ExecutionContext) : boolean
+  }
+
+  class UpdateCommand {
+    - collectionManager : CollectionManager
+    + UpdateCommand(collectionManager : CollectionManager)
+    + name() : String
+    + description() : String
+    + execute(args : String[], ctx : ExecutionContext) : boolean
+  }
+}
+
+package "io" {
+  class InputManager {
+    - out : OutputManager
+    - readers : Deque<BufferedReader>
+    - sources : Deque<String>
+    - endedSources : Deque<String>
+    + InputManager(in : InputStream, out : OutputManager)
+    + isScriptMode() : boolean
+    + readLine() : String
+    + pushScript(filePath : String) : void
+    + popScript() : void
+    + currentSource() : String
+    + pollEndedSource() : String
+    - closeTopReader() : void
+  }
+
+  class OutputManager {
+    - out : PrintStream
+    - err : PrintStream
+    + OutputManager(out : PrintStream, err : PrintStream)
+    + println(s : String) : void
+    + println() : void
+    + print(s : String) : void
+    + errorln(s : String) : void
+    + error(s : String) : void
+  }
+}
+
+package "managers" {
+  class CollectionManager {
+    - collection : HashSet<HumanBeing>
+    - initializationDate : ZonedDateTime
+    - fileManager : FileManager
+    - out : OutputManager
+    + CollectionManager(fileManager : FileManager, out : OutputManager)
+    + load() : void
+    + save() : void
+    + getInitializationDate() : ZonedDateTime
+    + getCollectionType() : String
+    + size() : int
+    + getAll() : Collection<HumanBeing>
+    + add(h : HumanBeing) : boolean
+    + findById(id : int) : Optional<HumanBeing>
+    + removeById(id : int) : boolean
+    + clear() : void
+    + min() : Optional<HumanBeing>
+    + removeLowerThan(pivot : HumanBeing) : int
+    + countLessThanWeaponType(weaponType : WeaponType) : long
+    + sortedAscending() : List<HumanBeing>
+    + carsSortedDescending() : List<Car>
+    + updateById(id : int, newValue : HumanBeing) : boolean
+  }
+
+  class CommandManager {
+    - commands : Map<String, Command>
+    - out : OutputManager
+    - in : InputManager
+    - historyManager : HistoryManager
+    - scriptStack : Deque<Path>
+    - scriptSet : Set<Path>
+    + CommandManager(out : OutputManager, in : InputManager)
+    + register(command : Command) : void
+    + getCommands() : Collection<Command>
+    + find(name : String) : Optional<Command>
+    + getHistoryManager() : HistoryManager
+    + executeLine(line : String, ctx : ExecutionContext) : boolean
+    - {static} tokenize(line : String) : String[]
+    + pushScript(fileName : String) : boolean
+    + popScript() : void
+    + notifyScriptEnded(endedSource : String) : void
+  }
+
+  class FileManager {
+    - filePath : Path
+    - out : OutputManager
+    + FileManager(filePath : Path, out : OutputManager)
+    + getFilePath() : Path
+    + read() : List<HumanBeing>
+    + write(humans : Set<HumanBeing>) : void
+  }
+
+  class HistoryManager {
+    - {static} LIMIT : int = 12
+    - history : Deque<String>
+    + add(commandName : String) : void
+    + list() : List<String>
+  }
+}
+
+package "models" {
+  class HumanBeing {
+    - id : Integer
+    - name : String
+    - coordinates : Coordinates
+    - creationDate : ZonedDateTime
+    - realHero : boolean
+    - hasToothpick : Boolean
+    - impactSpeed : Long
+    - weaponType : WeaponType
+    - mood : Mood
+    - car : Car
+    + HumanBeing()
+    + HumanBeing(id : Integer, name : String, coordinates : Coordinates, creationDate : ZonedDateTime, realHero : boolean, hasToothpick : Boolean, impactSpeed : Long, weaponType : WeaponType, mood : Mood, car : Car)
+    + getId() : Integer
+    + getName() : String
+    + getCoordinates() : Coordinates
+    + getCreationDate() : ZonedDateTime
+    + isRealHero() : boolean
+    + getHasToothpick() : Boolean
+    + getImpactSpeed() : Long
+    + getWeaponType() : WeaponType
+    + getMood() : Mood
+    + getCar() : Car
+    + compareTo(other : HumanBeing) : int
+    + toString() : String
+    + equals(o : Object) : boolean
+    + hashCode() : int
+  }
+
+  class Coordinates {
+    - x : float
+    - y : int
+    + Coordinates()
+    + Coordinates(x : float, y : int)
+    + getX() : float
+    + getY() : int
+    + toString() : String
+    + equals(o : Object) : boolean
+    + hashCode() : int
+  }
+
+  class Car {
+    - name : String
+    + Car()
+    + Car(name : String)
+    + getName() : String
+    + compareTo(other : Car) : int
+    + toString() : String
+    + equals(o : Object) : boolean
+    + hashCode() : int
+  }
+
+  enum Mood {
+    SORROW
+    LONGING
+    GLOOM
+    FRENZY
+  }
+
+  enum WeaponType {
+    AXE
+    SHOTGUN
+    BAT
+  }
+}
+
+package "util" {
+  class ExecutionContext {
+    - in : InputManager
+    - out : OutputManager
+    - collectionManager : CollectionManager
+    - commandManager : CommandManager
+    + ExecutionContext(in : InputManager, out : OutputManager, collectionManager : CollectionManager, commandManager : CommandManager)
+    + in() : InputManager
+    + out() : OutputManager
+    + collectionManager() : CollectionManager
+    + commandManager() : CommandManager
+  }
+
+  class GsonProvider {
+    - {static} GSON : Gson
+    - GsonProvider()
+    + {static} gson() : Gson
+  }
+
+  class HumanBeingInputBuilder {
+    - in : InputManager
+    - out : OutputManager
+    + HumanBeingInputBuilder(in : InputManager, out : OutputManager)
+    + readNew() : HumanBeing
+    + readForUpdate(existing : HumanBeing) : HumanBeing
+    - readWithFixedIdAndDate(id : int, creationDate : ZonedDateTime) : HumanBeing
+    - readCoordinates() : Coordinates
+    - readNullableCar() : Car
+    - readNullableMood() : Mood
+    - readWeaponType() : WeaponType
+    - {static} joinEnumValues(values : Enum<?>[]) : String
+    - readRequiredString(prompt : String) : String
+    - readNullableString(prompt : String) : String
+    - readInt(prompt : String) : int
+    - readFloat(prompt : String) : float
+    - readNullableLong(prompt : String, max : Long) : Long
+    - readBoolean(prompt : String) : boolean
+    - readBooleanObject(prompt : String) : Boolean
+    - {static} parseBoolean(s : String) : Boolean
+  }
+
+  class HumanBeingValidator {
+    - HumanBeingValidator()
+    + {static} validate(h : HumanBeing) : void
+    + {static} validateUniqueIds(humans : Iterable<HumanBeing>) : void
+  }
+
+  class IdGenerator {
+    - {static} nextId : int = 1
+    - IdGenerator()
+    + {static} next() : int
+    + {static} syncWith(humans : Collection<HumanBeing>) : void
+  }
+
+  class InputTerminatedException {
+    + InputTerminatedException(message : String)
+    + InputTerminatedException(message : String, cause : Throwable)
+  }
+
+  class ValidationException {
+    + ValidationException(message : String)
+  }
+
+  class ZonedDateTimeAdapter {
+    - {static} FMT : DateTimeFormatter
+    + serialize(src : ZonedDateTime, typeOfSrc : Type, context : JsonSerializationContext) : JsonElement
+    + deserialize(json : JsonElement, typeOfT : Type, context : JsonDeserializationContext) : ZonedDateTime
+  }
+}
+
+' inheritance / implementation
+AddCommand ..|> Command
+AddIfMinCommand ..|> Command
+ClearCommand ..|> Command
+CountLessThanWeaponTypeCommand ..|> Command
+ExecuteScriptCommand ..|> Command
+ExitCommand ..|> Command
+HelpCommand ..|> Command
+HistoryCommand ..|> Command
+InfoCommand ..|> Command
+PrintAscendingCommand ..|> Command
+PrintFieldDescendingCarCommand ..|> Command
+RemoveByIdCommand ..|> Command
+RemoveLowerCommand ..|> Command
+SaveCommand ..|> Command
+ShowCommand ..|> Command
+UpdateCommand ..|> Command
+
+HumanBeing ..|> "Comparable<HumanBeing>"
+Car ..|> "Comparable<Car>"
+InputTerminatedException --|> RuntimeException
+ValidationException --|> Exception
+ZonedDateTimeAdapter ..|> "JsonSerializer<ZonedDateTime>"
+ZonedDateTimeAdapter ..|> "JsonDeserializer<ZonedDateTime>"
+
+' composition / aggregation
+CommandManager *-- HistoryManager
+CommandManager o-- "0..*" Command
+CollectionManager *-- FileManager
+CollectionManager *-- "0..*" HumanBeing
+HumanBeing *-- Coordinates
+HumanBeing *-- Car
+
+' associations / dependencies
+Main ..> Console
+Main ..> InputManager
+Main ..> OutputManager
+
+Console --> InputManager
+Console --> OutputManager
+Console ..> FileManager
+Console ..> CollectionManager
+Console ..> CommandManager
+Console ..> ExecutionContext
+Console ..> HelpCommand
+Console ..> InfoCommand
+Console ..> ShowCommand
+Console ..> AddCommand
+Console ..> UpdateCommand
+Console ..> RemoveByIdCommand
+Console ..> ClearCommand
+Console ..> SaveCommand
+Console ..> ExecuteScriptCommand
+Console ..> ExitCommand
+Console ..> AddIfMinCommand
+Console ..> RemoveLowerCommand
+Console ..> HistoryCommand
+Console ..> CountLessThanWeaponTypeCommand
+Console ..> PrintAscendingCommand
+Console ..> PrintFieldDescendingCarCommand
+
+AddCommand --> CollectionManager
+AddCommand ..> HumanBeingInputBuilder
+AddCommand ..> HumanBeing
+
+AddIfMinCommand --> CollectionManager
+AddIfMinCommand ..> HumanBeingInputBuilder
+AddIfMinCommand ..> HumanBeing
+
+ClearCommand --> CollectionManager
+CountLessThanWeaponTypeCommand --> CollectionManager
+CountLessThanWeaponTypeCommand --> WeaponType
+ExecuteScriptCommand --> CommandManager
+HelpCommand --> CommandManager
+HistoryCommand --> HistoryManager
+InfoCommand --> CollectionManager
+PrintAscendingCommand --> CollectionManager
+PrintAscendingCommand ..> HumanBeing
+PrintFieldDescendingCarCommand --> CollectionManager
+PrintFieldDescendingCarCommand ..> Car
+RemoveByIdCommand --> CollectionManager
+RemoveLowerCommand --> CollectionManager
+RemoveLowerCommand ..> HumanBeingInputBuilder
+RemoveLowerCommand ..> HumanBeing
+SaveCommand --> CollectionManager
+ShowCommand --> CollectionManager
+ShowCommand ..> HumanBeing
+UpdateCommand --> CollectionManager
+UpdateCommand ..> HumanBeingInputBuilder
+UpdateCommand ..> HumanBeing
+
+InputManager --> OutputManager
+InputManager ..> InputTerminatedException
+
+CollectionManager --> OutputManager
+CollectionManager --> HumanBeingValidator
+CollectionManager --> IdGenerator
+CollectionManager ..> WeaponType
+CollectionManager ..> Car
+
+CommandManager --> OutputManager
+CommandManager --> InputManager
+CommandManager --> ExecutionContext
+CommandManager ..> InputTerminatedException
+
+FileManager --> OutputManager
+FileManager ..> HumanBeing
+FileManager ..> GsonProvider
+
+ExecutionContext --> InputManager
+ExecutionContext --> OutputManager
+ExecutionContext --> CollectionManager
+ExecutionContext --> CommandManager
+
+HumanBeing --> Mood
+HumanBeing --> WeaponType
+
+GsonProvider ..> ZonedDateTimeAdapter
+HumanBeingInputBuilder --> InputManager
+HumanBeingInputBuilder --> OutputManager
+HumanBeingInputBuilder ..> HumanBeing
+HumanBeingInputBuilder ..> Coordinates
+HumanBeingInputBuilder ..> Car
+HumanBeingInputBuilder ..> Mood
+HumanBeingInputBuilder ..> WeaponType
+HumanBeingInputBuilder --> IdGenerator
+HumanBeingInputBuilder --> HumanBeingValidator
+HumanBeingInputBuilder ..> InputTerminatedException
+HumanBeingValidator ..> HumanBeing
+HumanBeingValidator ..> ValidationException
+IdGenerator ..> HumanBeing
+@enduml

@@ -1,0 +1,15 @@
+info
+show
+add
+John
+1.2
+3
+true
+false
+10
+AXE
+FRENZY
+Tesla
+print_ascending
+history
+execute_script A.txt

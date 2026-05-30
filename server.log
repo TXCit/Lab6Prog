@@ -1,0 +1,163 @@
+2026-04-24 19:50:29.362 INFO  [main] server.ServerMain - Загрузка коллекции из файла data.json
+2026-04-24 19:50:29.416 INFO  [main] server.ServerMain - Коллекция загружена, элементов: 0
+2026-04-24 19:50:29.422 INFO  [main] server.UDPServer - Сервер запущен на порту 5555
+2026-04-24 20:18:43.551 INFO  [Thread-0] server.ServerMain - Получен сигнал завершения JVM, сервер будет остановлен
+2026-04-24 22:41:21.458 INFO  [main] server.ServerMain - Загрузка коллекции из файла data.json
+2026-04-24 22:41:21.516 INFO  [main] server.ServerMain - Коллекция загружена, элементов: 0
+2026-04-24 22:41:21.526 INFO  [main] server.UDPServer - Сервер запущен на порту 5555
+2026-04-24 22:42:37.745 INFO  [main] server.UDPServer - Получена серверная команда exit
+2026-04-24 22:42:37.766 INFO  [main] server.UDPServer - Сохранение коллекции перед завершением сервера
+2026-04-24 22:42:37.774 INFO  [main] server.UDPServer - Сервер завершил работу
+2026-04-24 22:42:37.775 INFO  [Thread-0] server.ServerMain - Получен сигнал завершения JVM, сервер будет остановлен
+2026-04-24 22:50:37.170 INFO  [main] server.ServerMain - Загрузка коллекции из файла data.json
+2026-04-24 22:50:37.209 INFO  [main] server.ServerMain - Коллекция загружена, элементов: 0
+2026-04-24 22:50:37.214 INFO  [main] server.UDPServer - Сервер запущен на порту 5555
+2026-04-25 02:27:38.750 INFO  [main] server.UDPServer - Получен новый запрос от /127.0.0.1:50724
+2026-04-25 02:27:38.774 INFO  [main] server.UDPServer - Команда распознана: add
+2026-04-25 02:27:38.777 INFO  [main] server.UDPServer - Команда add выполнена, success=true
+2026-04-25 02:27:38.780 INFO  [main] server.UDPServer - Ответ отправлен клиенту /127.0.0.1:50724
+2026-04-25 02:36:44.749 INFO  [Thread-0] server.ServerMain - Получен сигнал завершения JVM, сервер будет остановлен
+2026-04-25 02:37:22.463 INFO  [main] server.ServerMain - Загрузка коллекции из файла data.json
+2026-04-25 02:37:22.499 INFO  [main] server.ServerMain - Коллекция загружена, элементов: 0
+2026-04-25 02:37:22.505 INFO  [main] server.UDPServer - Сервер запущен на порту 5555
+2026-04-25 13:32:04.226 INFO  [main] server.ServerMain - Загрузка коллекции из файла data.json
+2026-04-25 13:32:04.298 INFO  [main] server.ServerMain - Коллекция загружена, элементов: 0
+2026-04-25 13:32:04.307 INFO  [main] server.UDPServer - Сервер запущен на порту 5555
+2026-04-25 13:32:41.812 INFO  [main] server.UDPServer - Получен новый запрос от /127.0.0.1:51859
+2026-04-25 13:32:41.830 INFO  [main] server.UDPServer - Команда распознана: info
+2026-04-25 13:32:41.835 INFO  [main] server.UDPServer - Команда info выполнена, success=true
+2026-04-25 13:32:41.840 INFO  [main] server.UDPServer - Ответ отправлен клиенту /127.0.0.1:51859
+2026-04-25 13:32:41.882 INFO  [main] server.UDPServer - Получен новый запрос от /127.0.0.1:51859
+2026-04-25 13:32:41.883 INFO  [main] server.UDPServer - Команда распознана: show
+2026-04-25 13:32:41.883 INFO  [main] server.UDPServer - Команда show выполнена, success=true
+2026-04-25 13:32:41.884 INFO  [main] server.UDPServer - Ответ отправлен клиенту /127.0.0.1:51859
+2026-04-25 13:32:41.967 INFO  [main] server.UDPServer - Получен новый запрос от /127.0.0.1:51859
+2026-04-25 13:32:41.972 INFO  [main] server.UDPServer - Команда распознана: add
+2026-04-25 13:32:41.976 INFO  [main] server.UDPServer - Команда add выполнена, success=true
+2026-04-25 13:32:41.977 INFO  [main] server.UDPServer - Ответ отправлен клиенту /127.0.0.1:51859
+2026-04-25 13:32:41.999 INFO  [main] server.UDPServer - Получен новый запрос от /127.0.0.1:51859
+2026-04-25 13:32:41.999 INFO  [main] server.UDPServer - Команда распознана: print_ascending
+2026-04-25 13:32:42.001 INFO  [main] server.UDPServer - Команда print_ascending выполнена, success=true
+2026-04-25 13:32:42.010 INFO  [main] server.UDPServer - Ответ отправлен клиенту /127.0.0.1:51859
+2026-04-25 13:32:42.074 INFO  [main] server.UDPServer - Получен новый запрос от /127.0.0.1:51859
+2026-04-25 13:32:42.075 INFO  [main] server.UDPServer - Команда распознана: info
+2026-04-25 13:32:42.075 INFO  [main] server.UDPServer - Команда info выполнена, success=true
+2026-04-25 13:32:42.076 INFO  [main] server.UDPServer - Ответ отправлен клиенту /127.0.0.1:51859
+2026-04-25 13:32:42.098 INFO  [main] server.UDPServer - Получен новый запрос от /127.0.0.1:51859
+2026-04-25 13:32:42.098 INFO  [main] server.UDPServer - Команда распознана: show
+2026-04-25 13:32:42.099 INFO  [main] server.UDPServer - Команда show выполнена, success=true
+2026-04-25 13:32:42.100 INFO  [main] server.UDPServer - Ответ отправлен клиенту /127.0.0.1:51859
+2026-04-25 13:32:42.143 INFO  [main] server.UDPServer - Получен новый запрос от /127.0.0.1:51859
+2026-04-25 13:32:42.145 INFO  [main] server.UDPServer - Команда распознана: add
+2026-04-25 13:32:42.145 INFO  [main] server.UDPServer - Команда add выполнена, success=true
+2026-04-25 13:32:42.146 INFO  [main] server.UDPServer - Ответ отправлен клиенту /127.0.0.1:51859
+2026-04-25 13:32:42.167 INFO  [main] server.UDPServer - Получен новый запрос от /127.0.0.1:51859
+2026-04-25 13:32:42.168 INFO  [main] server.UDPServer - Команда распознана: print_ascending
+2026-04-25 13:32:42.168 INFO  [main] server.UDPServer - Команда print_ascending выполнена, success=true
+2026-04-25 13:32:42.169 INFO  [main] server.UDPServer - Ответ отправлен клиенту /127.0.0.1:51859
+2026-04-25 13:43:25.284 INFO  [Thread-0] server.ServerMain - Получен сигнал завершения JVM, сервер будет остановлен
+2026-04-25 14:00:52.929 INFO  [main] server.ServerMain - Загрузка коллекции из файла data.json
+2026-04-25 14:00:53.006 INFO  [main] server.ServerMain - Коллекция загружена, элементов: 0
+2026-04-25 14:00:53.018 INFO  [main] server.UDPServer - Сервер запущен на порту 5555
+2026-04-25 14:01:56.024 INFO  [main] server.UDPServer - Получен новый запрос от /127.0.0.1:55570
+2026-04-25 14:01:56.035 INFO  [main] server.UDPServer - Команда распознана: show
+2026-04-25 14:01:56.036 INFO  [main] server.UDPServer - Команда show выполнена, success=true
+2026-04-25 14:01:56.041 INFO  [main] server.UDPServer - Ответ отправлен клиенту /127.0.0.1:55570
+2026-04-25 14:02:08.901 INFO  [Thread-0] server.ServerMain - Получен сигнал завершения JVM, сервер будет остановлен
+2026-04-25 14:02:19.230 INFO  [main] server.ServerMain - Загрузка коллекции из файла data.json
+2026-04-25 14:02:19.297 INFO  [main] server.ServerMain - Коллекция загружена, элементов: 0
+2026-04-25 14:02:19.307 INFO  [main] server.UDPServer - Сервер запущен на порту 5555
+2026-04-25 14:02:23.327 INFO  [main] server.UDPServer - Получен новый запрос от /127.0.0.1:55570
+2026-04-25 14:02:23.342 INFO  [main] server.UDPServer - Команда распознана: show
+2026-04-25 14:02:23.343 INFO  [main] server.UDPServer - Команда show выполнена, success=true
+2026-04-25 14:02:23.349 INFO  [main] server.UDPServer - Ответ отправлен клиенту /127.0.0.1:55570
+2026-04-25 14:03:04.374 INFO  [main] server.UDPServer - Получен новый запрос от /127.0.0.1:55570
+2026-04-25 14:03:04.378 INFO  [main] server.UDPServer - Команда распознана: add
+2026-04-25 14:03:04.379 INFO  [main] server.UDPServer - Команда add выполнена, success=true
+2026-04-25 14:03:04.380 INFO  [main] server.UDPServer - Ответ отправлен клиенту /127.0.0.1:55570
+2026-04-25 14:03:07.587 INFO  [main] server.UDPServer - Получен новый запрос от /127.0.0.1:55570
+2026-04-25 14:03:07.588 INFO  [main] server.UDPServer - Команда распознана: show
+2026-04-25 14:03:07.590 INFO  [main] server.UDPServer - Команда show выполнена, success=true
+2026-04-25 14:03:07.595 INFO  [main] server.UDPServer - Ответ отправлен клиенту /127.0.0.1:55570
+2026-04-25 14:03:23.904 INFO  [main] server.UDPServer - Получена серверная команда save
+2026-04-25 14:03:30.167 INFO  [Thread-0] server.ServerMain - Получен сигнал завершения JVM, сервер будет остановлен
+2026-04-25 14:03:48.751 INFO  [main] server.ServerMain - Загрузка коллекции из файла data.json
+2026-04-25 14:03:48.846 INFO  [main] server.ServerMain - Коллекция загружена, элементов: 1
+2026-04-25 14:03:48.856 INFO  [main] server.UDPServer - Сервер запущен на порту 5555
+2026-04-25 14:04:20.407 INFO  [main] server.UDPServer - Получен новый запрос от /127.0.0.1:55570
+2026-04-25 14:04:20.420 INFO  [main] server.UDPServer - Команда распознана: show
+2026-04-25 14:04:20.422 INFO  [main] server.UDPServer - Команда show выполнена, success=true
+2026-04-25 14:04:20.433 INFO  [main] server.UDPServer - Ответ отправлен клиенту /127.0.0.1:55570
+2026-04-25 14:05:11.231 INFO  [main] server.UDPServer - Получен новый запрос от /127.0.0.1:55570
+2026-04-25 14:05:11.232 INFO  [main] server.UDPServer - Команда распознана: info
+2026-04-25 14:05:11.235 INFO  [main] server.UDPServer - Команда info выполнена, success=true
+2026-04-25 14:05:11.235 INFO  [main] server.UDPServer - Ответ отправлен клиенту /127.0.0.1:55570
+2026-04-25 14:05:11.257 INFO  [main] server.UDPServer - Получен новый запрос от /127.0.0.1:55570
+2026-04-25 14:05:11.258 INFO  [main] server.UDPServer - Команда распознана: show
+2026-04-25 14:05:11.258 INFO  [main] server.UDPServer - Команда show выполнена, success=true
+2026-04-25 14:05:11.259 INFO  [main] server.UDPServer - Ответ отправлен клиенту /127.0.0.1:55570
+2026-04-25 14:05:11.280 INFO  [main] server.UDPServer - Получен новый запрос от /127.0.0.1:55570
+2026-04-25 14:05:11.282 INFO  [main] server.UDPServer - Команда распознана: add
+2026-04-25 14:05:11.282 INFO  [main] server.UDPServer - Команда add выполнена, success=true
+2026-04-25 14:05:11.283 INFO  [main] server.UDPServer - Ответ отправлен клиенту /127.0.0.1:55570
+2026-04-25 14:05:11.304 INFO  [main] server.UDPServer - Получен новый запрос от /127.0.0.1:55570
+2026-04-25 14:05:11.305 INFO  [main] server.UDPServer - Команда распознана: print_ascending
+2026-04-25 14:05:11.306 INFO  [main] server.UDPServer - Команда print_ascending выполнена, success=true
+2026-04-25 14:05:11.307 INFO  [main] server.UDPServer - Ответ отправлен клиенту /127.0.0.1:55570
+2026-04-25 14:05:19.067 INFO  [main] server.UDPServer - Получен новый запрос от /127.0.0.1:55570
+2026-04-25 14:05:19.068 INFO  [main] server.UDPServer - Команда распознана: show
+2026-04-25 14:05:19.068 INFO  [main] server.UDPServer - Команда show выполнена, success=true
+2026-04-25 14:05:19.069 INFO  [main] server.UDPServer - Ответ отправлен клиенту /127.0.0.1:55570
+2026-04-25 14:17:41.462 INFO  [Thread-0] server.ServerMain - Получен сигнал завершения JVM, сервер будет остановлен
+2026-04-25 14:17:43.023 INFO  [main] server.ServerMain - Загрузка коллекции из файла data.json
+2026-04-25 14:17:43.101 INFO  [main] server.ServerMain - Коллекция загружена, элементов: 1
+2026-04-25 14:17:43.109 INFO  [main] server.UDPServer - Сервер запущен на порту 80
+2026-04-25 14:18:28.433 INFO  [main] server.UDPServer - Получен новый запрос от /127.0.0.1:59784
+2026-04-25 14:18:28.446 INFO  [main] server.UDPServer - Команда распознана: show
+2026-04-25 14:18:28.449 INFO  [main] server.UDPServer - Команда show выполнена, success=true
+2026-04-25 14:18:28.458 INFO  [main] server.UDPServer - Ответ отправлен клиенту /127.0.0.1:59784
+2026-04-25 15:05:43.318 INFO  [Thread-0] server.ServerMain - Получен сигнал завершения JVM, сервер будет остановлен
+2026-05-22 19:46:16.320 INFO  [main] server.ServerMain - Загрузка коллекции из файла data.json
+2026-05-22 19:46:16.424 INFO  [main] server.ServerMain - Коллекция загружена, элементов: 1
+2026-05-22 19:46:16.437 INFO  [main] server.UDPServer - Сервер запущен на порту 80
+2026-05-22 19:46:40.738 INFO  [Thread-0] server.ServerMain - Получен сигнал завершения JVM, сервер будет остановлен
+2026-05-22 20:58:29.136 INFO  [main] server.ServerMain - Загрузка коллекции из файла data.json
+2026-05-22 20:58:29.193 INFO  [main] server.ServerMain - Коллекция загружена, элементов: 1
+2026-05-22 20:58:29.199 INFO  [main] server.UDPServer - Сервер запущен на порту 80
+2026-05-22 20:58:39.396 INFO  [main] server.UDPServer - Получен новый запрос от /127.0.0.1:58471
+2026-05-22 20:58:39.397 INFO  [main] server.UDPServer - Команда распознана: show
+2026-05-22 20:58:39.399 INFO  [main] server.UDPServer - Команда show выполнена, success=true
+2026-05-22 20:58:39.436 INFO  [main] server.UDPServer - Ответ отправлен клиенту /127.0.0.1:58471
+2026-05-22 21:02:42.190 INFO  [main] server.UDPServer - Получен новый запрос от /127.0.0.1:58471
+2026-05-22 21:02:42.191 INFO  [main] server.UDPServer - Команда распознана: add
+2026-05-22 21:02:42.192 INFO  [main] server.UDPServer - Команда add выполнена, success=true
+2026-05-22 21:02:42.192 INFO  [main] server.UDPServer - Ответ отправлен клиенту /127.0.0.1:58471
+2026-05-22 21:03:19.630 INFO  [Thread-0] server.ServerMain - Получен сигнал завершения JVM, сервер будет остановлен
+2026-05-22 21:08:12.020 INFO  [main] server.ServerMain - Загрузка коллекции из файла data.json
+2026-05-22 21:08:12.084 INFO  [main] server.ServerMain - Коллекция загружена, элементов: 1
+2026-05-22 21:08:12.092 INFO  [main] server.UDPServer - Сервер запущен на порту 80
+2026-05-22 21:08:42.800 INFO  [main] server.UDPServer - Получен новый запрос от /127.0.0.1:61387
+2026-05-22 21:08:42.802 INFO  [main] server.UDPServer - Команда распознана: add
+2026-05-22 21:08:42.802 INFO  [main] server.UDPServer - Команда add выполнена, success=true
+2026-05-22 21:08:42.836 INFO  [main] server.UDPServer - Ответ отправлен клиенту /127.0.0.1:61387
+2026-05-22 21:09:19.877 INFO  [Thread-0] server.ServerMain - Получен сигнал завершения JVM, сервер будет остановлен
+2026-05-22 21:10:00.226 INFO  [main] server.ServerMain - Загрузка коллекции из файла data.json
+2026-05-22 21:10:00.279 INFO  [main] server.ServerMain - Коллекция загружена, элементов: 1
+2026-05-22 21:10:00.286 INFO  [main] server.UDPServer - Сервер запущен на порту 80
+2026-05-22 21:10:11.575 INFO  [Thread-0] server.ServerMain - Получен сигнал завершения JVM, сервер будет остановлен
+2026-05-22 21:10:42.529 INFO  [main] server.ServerMain - Загрузка коллекции из файла data.json
+2026-05-22 21:10:42.586 INFO  [main] server.ServerMain - Коллекция загружена, элементов: 1
+2026-05-22 21:10:42.592 INFO  [main] server.UDPServer - Сервер запущен на порту 80
+2026-05-22 21:10:47.914 INFO  [Thread-0] server.ServerMain - Получен сигнал завершения JVM, сервер будет остановлен
+2026-05-23 13:41:06.745 INFO  [main] server.ServerMain - Загрузка коллекции из файла data.json
+2026-05-23 13:41:06.852 INFO  [main] server.ServerMain - Коллекция загружена, элементов: 1
+2026-05-23 13:41:06.869 INFO  [main] server.UDPServer - Сервер запущен на порту 80
+2026-05-23 13:48:04.140 INFO  [Thread-0] server.ServerMain - Получен сигнал завершения JVM, сервер будет остановлен
+2026-05-23 16:21:00.052 INFO  [main] server.ServerMain - Загрузка коллекции из файла data.json
+2026-05-23 16:21:00.135 INFO  [main] server.ServerMain - Коллекция загружена, элементов: 1
+2026-05-23 16:21:00.145 INFO  [main] server.UDPServer - Сервер запущен на порту 80
+2026-05-23 16:21:36.699 INFO  [main] server.UDPServer - Получен новый запрос от /127.0.0.1:63387
+2026-05-23 16:21:36.703 INFO  [main] server.UDPServer - Команда распознана: add
+2026-05-23 16:21:36.706 INFO  [main] server.UDPServer - Команда add выполнена, success=true
+2026-05-23 16:21:36.772 INFO  [main] server.UDPServer - Ответ отправлен клиенту /127.0.0.1:63387
+2026-05-23 17:38:13.722 INFO  [Thread-0] server.ServerMain - Получен сигнал завершения JVM, сервер будет остановлен

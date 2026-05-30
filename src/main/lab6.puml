@@ -1,0 +1,83 @@
+@startuml
+skinparam packageStyle rectangle
+
+package common {
+  class CommandDescriptions
+  package network {
+    class Request {
+      - commandName: String
+      - args: String[]
+      - humanBeing: HumanBeing
+    }
+    class Response {
+      - success: boolean
+      - message: String
+      - humans: List<HumanBeing>
+      - cars: List<Car>
+    }
+    class SerializationUtils
+  }
+}
+
+package models {
+  class HumanBeing
+  class Coordinates
+  class Car
+  enum WeaponType
+  enum Mood
+}
+
+package client {
+  class ClientMain
+  class ClientConsole
+  class ClientCommandParser
+  class ClientNetworkManager
+  class ServerUnavailableException
+}
+
+package server {
+  class ServerMain
+  class UDPServer
+  class RequestReader
+  class ResponseSender
+  class ServerCommandExecutor
+  record ReceivedDatagram
+}
+
+package managers {
+  class CollectionManager
+  class FileManager
+  class HistoryManager
+}
+
+ClientMain --> ClientConsole
+ClientConsole --> ClientNetworkManager
+ClientConsole --> ClientCommandParser
+ClientConsole --> HistoryManager
+ClientConsole --> Request
+ClientNetworkManager --> SerializationUtils
+ClientNetworkManager ..> Response
+
+ServerMain --> UDPServer
+ServerMain --> CollectionManager
+ServerMain --> FileManager
+UDPServer --> RequestReader
+UDPServer --> ResponseSender
+UDPServer --> ServerCommandExecutor
+UDPServer --> SerializationUtils
+RequestReader --> ReceivedDatagram
+ResponseSender --> Response
+ServerCommandExecutor --> CollectionManager
+ServerCommandExecutor --> Request
+ServerCommandExecutor --> Response
+
+Request --> HumanBeing
+Response --> HumanBeing
+Response --> Car
+HumanBeing --> Coordinates
+HumanBeing --> WeaponType
+HumanBeing --> Mood
+HumanBeing --> Car
+CollectionManager --> HumanBeing
+CollectionManager --> FileManager
+@enduml
